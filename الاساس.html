@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>القنوات</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Tahoma,sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#0f172a,#1e293b,#334155);
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:30px;
+}
+
+.container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+    width:100%;
+    max-width:1000px;
+}
+
+.channel{
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(15px);
+    border:1px solid rgba(255,255,255,0.15);
+    border-radius:25px;
+    padding:20px;
+    text-align:center;
+    transition:0.4s;
+    box-shadow:0 10px 30px rgba(0,0,0,0.4);
+}
+
+.channel:hover{
+    transform:translateY(-10px) scale(1.05);
+    box-shadow:0 20px 40px rgba(0,0,0,0.5);
+}
+
+.channel img{
+    width:120px;
+    height:120px;
+    object-fit:contain;
+    background:white;
+    border-radius:20px;
+    padding:10px;
+    margin-bottom:15px;
+}
+
+.channel button{
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:15px;
+    background:linear-gradient(45deg,#00c6ff,#0072ff);
+    color:white;
+    font-size:18px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.channel button:hover{
+    transform:scale(1.05);
+    background:linear-gradient(45deg,#0072ff,#00c6ff);
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="channel">
+    <img src="https://shahid.mbc.net/mediaObject/05162db8-9f01-4aeb-95e8-52aba8baf609">
+    <a href="mbc3.html">
+        <button>ام بي سي 3</button>
+    </a>
+</div>
+
+<div class="channel">
+    <img src="https://upload.wikimedia.org/wikipedia/ar/1/10/%D8%B4%D8%B9%D8%A7%D8%B1_%D8%B3%D8%A8%D9%8A%D8%B3%D8%AA%D9%88%D9%86.png">
+    <button onclick="window.location.href='سبيستون.html'">
+        سبيستون
+    </button>
+</div>
+<div class="channel">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/d/d7/Bein_sport_ana_logo.png">
+    <button onclick="window.location.href='بي ان سبورت.html'">
+        بي ان سبورت
+    </button>
+</div>
+
+</div>
+
+</body>
+</html>
